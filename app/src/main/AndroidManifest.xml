@@ -12,6 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TugasMandiri_Dhika">
 
+        <!-- Halaman Login sebagai halaman pertama yang muncul -->
         <activity
             android:name=".LoginActivity"
             android:exported="true">
@@ -21,12 +22,24 @@
             </intent-filter>
         </activity>
 
+        <!-- Halaman Register -->
         <activity
             android:name=".RegisterActivity"
             android:exported="false" />
 
+        <!-- Halaman Utama (Home) -->
         <activity
             android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Halaman Daftar Produk -->
+        <activity
+            android:name=".ListProdukActivity"
+            android:exported="false" />
+
+        <!-- Halaman Daftar Kategori Barang (YANG BARU DITAMBAHKAN) -->
+        <activity
+            android:name=".ListKategoriActivity"
             android:exported="false" />
 
     </application>
